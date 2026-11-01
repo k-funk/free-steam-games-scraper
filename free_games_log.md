@@ -1,5 +1,23 @@
 # Free Steam Games Log
 
+## 2026-10-31
+
+- **Asleep: Act 1**
+  - Release Date: 2024-05-09
+  - Steam Store: https://store.steampowered.com/app/1583850
+  - Offer Valid: 2026-10-31 01:01 – 2026-11-02 18:00
+  - Description: Immersed in her nightmares, in a chaotic reality, confused and all alone. The only safe place is her room, but not forever... She wanders through an empty city and strange places while fleeing from creatures lurking in the darkness to find out what's going on. You are in the skin of Ana Lúcia.
+  - Genre: Action, Adventure, Indie, Simulation
+
+## 2026-10-29
+
+- **Hexologic**
+  - Release Date: 2018-05-28
+  - Steam Store: https://store.steampowered.com/app/785890
+  - Offer Valid: 2026-10-29 17:30 – 2026-10-31 17:00
+  - Description: Do you like Sudoku? You will love Hexologic! A puzzle game based on hexagonal fields. Over 40 different levels where you will challenge your deductive abilities.
+  - Genre: Casual, Indie, Strategy
+
 ## 2026-10-09
 
 - **Fireside Feelings**
