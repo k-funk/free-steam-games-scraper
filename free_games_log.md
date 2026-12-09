@@ -1,5 +1,14 @@
 # Free Steam Games Log
 
+## 2026-12-09
+
+- **Call of Juarez: Gunslinger**
+  - Release Date: 2013-05-22
+  - Steam Store: https://store.steampowered.com/app/204450
+  - Offer Valid: 2026-12-09 18:01 – 2026-12-11 18:00
+  - Description: From the dust of a gold mine to the dirt of a saloon, Call of Juarez: Gunslinger is a real homage to the Wild West tales. Live the epic and violent journey of a ruthless bounty hunter on the trail of the West’s most notorious outlaws.
+  - Genre: Action
+
 ## 2026-10-31
 
 - **Asleep: Act 1**
