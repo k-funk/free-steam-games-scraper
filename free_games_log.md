@@ -1,5 +1,14 @@
 # Free Steam Games Log
 
+## 2026-12-18
+
+- **Vampire Party**
+  - Release Date: 2026-12-18
+  - Steam Store: https://store.steampowered.com/app/5711280
+  - Offer Valid: 2026-12-18 17:01 – 2026-12-20 16:00
+  - Description: In Vampire Party, accidents happen while up to 4 players throw rocks at each other. (Feed note: the listing says "DO NOT BUY" and that the game is supposed to be free for 48 hours to download and keep while the backend is sorted out. Verify on Steam before relying on it.)
+  - Genre: Action, Casual
+
 ## 2026-12-09
 
 - **Call of Juarez: Gunslinger**
