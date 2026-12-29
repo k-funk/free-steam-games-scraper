@@ -1,0 +1,40 @@
+name: Update free games log
+
+on:
+  schedule:
+    - cron: "37 18 * * *" # daily, 18:37 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write # to re-enable this workflow, see the last step
+
+concurrency:
+  group: free-games
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - run: python3 scripts/update_free_games.py
+
+      - name: Commit and push new games
+        run: |
+          if git diff --quiet -- free_games_log.md; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add new free games" free_games_log.md
+          git push origin main
+
+      # GitHub disables schedules in public repos after 60 days without activity.
+      - name: Keep the schedule enabled
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/free-games.yml/enable"
